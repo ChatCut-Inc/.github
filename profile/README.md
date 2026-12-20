@@ -36,7 +36,7 @@
 
 ## Desktop, Hosted MCP & CLI
 
-- **ChatCut Desktop** (macOS 13+, Windows 10+ x64, Linux x64 AppImage): local multi-track editor with built-in local MCP server (`chatcut_desktop`, supporting Claude Code, Codex, Hermes Agent, DeepSeek Harness, Antigravity, Kimi Code, MiniMax Code, Pi, and other MCP-capable agents) plus native round-trip for Premiere Pro (`.prproj`), DaVinci Resolve (`.drp`, 20.2+), Final Cut Pro (`.fcpxml`/`.fcpxmld`), FCP7 XML (`.xml`), and CapCut/Jianying drafts.
+- **ChatCut Desktop** (macOS 13+, Windows 10+ x64, Linux x64 AppImage): local multi-track editor with a built-in local MCP server (`chatcut_desktop` for Claude Code, Codex, Hermes Agent, Antigravity, and other MCP-capable agents) and in-app Agent Selection (including DeepSeek Harness, Kimi Code, MiniMax Code, and Pi). Supports native timeline export and offline import for Premiere Pro (`.prproj`), DaVinci Resolve (`.drp`, 20.2+; `.dra` import), Final Cut Pro (`.fcpxml` export; `.fcpxml`/`.fcpxmld` import), FCP7 XML (`.xml`), and CapCut/Jianying drafts.
 - **Hosted MCP & Web Plugin**: direct connections for TRAE Work, Muse, Manus, Cursor, and Grok Bot alongside the browser editor at [app.chatcut.io](https://app.chatcut.io).
 - **CLI & stdio MCP bridge** ([`@chatcut/cli` on npm](https://www.npmjs.com/package/@chatcut/cli), free proprietary CLI, `UNLICENSED`): install Desktop, register acquisition skills, run `npx -y @chatcut/cli mcp`, and diagnose agent connections.
 - Start in your agent: `Read ChatCut.io/desktop to install ChatCut`
